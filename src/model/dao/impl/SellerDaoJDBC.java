@@ -102,7 +102,7 @@ public class SellerDaoJDBC implements SellerDao{
 			
 			int rows = st.executeUpdate();
 			if(rows == 0) {
-				throw new DbException("No seller was found.");
+				throw new DbException("No seller was found!");
 			}
 		}
 		catch (SQLException e) {
