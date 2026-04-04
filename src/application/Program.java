@@ -25,5 +25,10 @@ public class Program {
 		
 		list.forEach(IO::println);
 		
+		IO.println("\n ==== TEST 3: seller findAll ====");
+		list = sellerDao.findAll();
+		
+		list.forEach(IO::println);
+		
 	}
 }
