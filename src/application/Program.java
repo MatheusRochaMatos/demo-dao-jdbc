@@ -31,10 +31,18 @@ public class Program {
 		
 		list.forEach(IO::println);
 		
-		IO.println("\n ==== TEST 4: seller inset ====");
+		/*IO.println("\n ==== TEST 4: seller inset ====");
 		Seller newSeller = new Seller(null, "Greg", "greg@gmail.com", LocalDate.now(), 4000.0, department);
 		sellerDao.insert(newSeller);
-		IO.println("Inserted! New id = " + newSeller.getId());
+		IO.println("Inserted! New id = " + newSeller.getId()); */
 		
+		IO.println("\n ==== TEST 5: seller update ====");
+		seller = sellerDao.findById(1);
+		seller.setName("Martha Waine");
+		seller.setEmail("martha@gmail.com");
+		sellerDao.update(seller);
+		
+		IO.println("Update completed");
+	
 	}
 }
