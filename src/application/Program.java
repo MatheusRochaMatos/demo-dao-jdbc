@@ -1,13 +1,21 @@
 package application;
 
+import java.time.LocalDate;
+
 import model.entities.Department;
+import model.entities.Seller;
 
 public class Program {
 
 	public static void main(String[] args) {
 		
 		Department obj = new Department(1, "Books");
-		IO.println(obj);
+		
+		Seller seller = new Seller(21, "Bob", "bob@gmail.com", LocalDate.parse("1998-05-23"), 3000.0, obj);
+		
+		IO.println(seller);
+		
+		
 		
 	}
 
