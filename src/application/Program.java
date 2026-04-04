@@ -1,5 +1,6 @@
 package application;
 
+import java.time.LocalDate;
 import java.util.List;
 
 import model.dao.DaoFactory;
@@ -29,6 +30,11 @@ public class Program {
 		list = sellerDao.findAll();
 		
 		list.forEach(IO::println);
+		
+		IO.println("\n ==== TEST 4: seller inset ====");
+		Seller newSeller = new Seller(null, "Greg", "greg@gmail.com", LocalDate.now(), 4000.0, department);
+		sellerDao.insert(newSeller);
+		IO.println("Inserted! New id = " + newSeller.getId());
 		
 	}
 }
