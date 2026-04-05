@@ -3,14 +3,14 @@ package application;
 import java.util.List;
 
 import model.dao.DaoFactory;
-import model.dao.DepartmentDao;
+import model.dao.GenericDao;
 import model.entities.Department;
 
 public class Program2 {
 	public static void main(String[]args) {
 		
 		
-		DepartmentDao depDao = DaoFactory.createDepartmentDao();
+		GenericDao<Department> depDao = DaoFactory.createDepartmentDao();
 		/*
 		IO.println("========  TEST 1: department insert   ========");
 		Department dep = new Department(null, "Automotive");
@@ -30,7 +30,7 @@ public class Program2 {
 		IO.println("Delete completed");*/
 		
 		IO.println("\n========  TEST 4: department findById   ========");
-		dep = depDao.findById(7);
+		dep = depDao.findById(3);
 		IO.println(dep);
 		
 		

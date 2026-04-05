@@ -12,6 +12,7 @@ public class Program {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
+		
 		SellerDao sellerDao = DaoFactory.createSellerDao();
 		
 		
@@ -32,7 +33,7 @@ public class Program {
 		Seller newSeller = new Seller(null, "Greg", "greg@gmail.com", LocalDate.now(), 4000.0, department);
 		sellerDao.insert(newSeller);
 		IO.println("Inserted! New id = " + newSeller.getId()); */
-		
+			
 		IO.println("\n ==== TEST 5: seller update ====");
 		seller = sellerDao.findById(1);
 		seller.setName("Martha Waine");
